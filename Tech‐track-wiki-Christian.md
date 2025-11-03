@@ -32,5 +32,29 @@ nadeel
 ## Pokemon TCG API
 - live data prijzen
 
+## Keuze sofascore
+veel data
+interessant
+
+
+# Week 2
+hele week ziek
+
+## Inhalen
+- concept uitschrijven en inleveren
+- presentaties doorlezen
+- opdrachten maken
+
+feedback
+denken aan welke grafieken en data ik kan maken.
+
+
+# Week 3
+D3 opdrachten maken
+svelte
+
+
+
+
 
 
