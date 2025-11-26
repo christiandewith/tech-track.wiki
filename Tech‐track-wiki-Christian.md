@@ -1,6 +1,7 @@
 # Welkom op  mijn Tech track wiki!
 
-## Week 1 API zoeken
+## Week 1 API zoeken# Welkom op  mijn Tech track wiki!
+
 Onderzoek naar mogelijke API's gerelateerd aan hobbies. 
 
 ###  Sofascore API
